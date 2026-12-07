@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1638959586140098560",
+    "conversation_id": "2115474092728242294",
+    "created_at": "2026-10-28T16:01:41.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T17:01:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115474092728242294"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2063957681984225280",
+          "start": 3,
+          "username": "YuwenMewo"
+        },
+        {
+          "end": 21,
+          "id": "2070422784073998336",
+          "start": 15,
+          "username": "qn5ly"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115474092728242294",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115392674488545477",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YuwenMewo: @qn5ly 尼玛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1638959586140098560",
+        "conversation_id": "2115474092728242294",
+        "created_at": "2026-10-28T16:01:41.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:01:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115474092728242294"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2063957681984225280",
+              "start": 3,
+              "username": "YuwenMewo"
+            },
+            {
+              "end": 21,
+              "id": "2070422784073998336",
+              "start": 15,
+              "username": "qn5ly"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115474092728242294",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115392674488545477",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YuwenMewo: @qn5ly 尼玛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063957681984225280",
+        "conversation_id": "2115377712131178806",
+        "created_at": "2026-10-28T10:38:10.000Z",
+        "display_text_range": [
+          7,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:38:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115392674488545477"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2070422784073998336",
+              "start": 0,
+              "username": "qn5ly"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115392674488545477",
+        "in_reply_to_user_id": "2070422784073998336",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 306,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115382425987772718",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qn5ly 尼玛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-23T17:43:19.000Z",
+        "description": "无性别enby/药理help/互动互fo/偏爱:@Numiouoo/友跨友同友全部/暂勿私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiuyouforwhite",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiuyouforwhite",
+                "start": 0,
+                "url": "https://t.co/70X6nkO8V4"
+              }
+            ]
+          }
+        },
+        "id": "1638959586140098560",
+        "is_identity_verified": false,
+        "location": "Thrillingly pointless",
+        "most_recent_tweet_id": "2115474092728242294",
+        "name": "反胃的Sisyphus",
+        "pinned_tweet_id": "2072788008865243544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1638959586140098560/1777837107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043493826246082560/syYxrkxW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2970,
+          "following_count": 1468,
+          "like_count": 6461,
+          "listed_count": 2,
+          "media_count": 82,
+          "tweet_count": 3015
+        },
+        "url": "https://t.co/70X6nkO8V4",
+        "username": "fanwei_17",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-08T12:21:21.000Z",
+        "description": "🏳️‍⚧️ MTF ♀ 🎂 10.19 💉 HRT 2025.06.30 🍥 持证含糖\n我的便宜机场：https://t.co/jQlnF3bfYU 1.99R 100g\n✨ 希望变温柔\n我的telegram群：https://t.co/0erYh5g4eD",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "药娘云.com",
+                "end": 74,
+                "expanded_url": "https://xn--9kqv4zdq7a.com",
+                "start": 51,
+                "url": "https://t.co/jQlnF3bfYU"
+              },
+              {
+                "display_url": "t.me/tywgroup",
+                "end": 129,
+                "expanded_url": "https://t.me/tywgroup",
+                "start": 106,
+                "url": "https://t.co/0erYh5g4eD"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "药娘云.com",
+                "end": 23,
+                "expanded_url": "https://xn--9kqv4zdq7a.com/",
+                "start": 0,
+                "url": "https://t.co/iyn2OLbYhX"
+              }
+            ]
+          }
+        },
+        "id": "2063957681984225280",
+        "is_identity_verified": false,
+        "location": "Adelaide",
+        "most_recent_tweet_id": "2115459954295652842",
+        "name": "唐毓文",
+        "pinned_tweet_id": "2115365387122676071",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063957681984225280/1781144220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063959820148064256/gZr_9bTC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4205,
+          "following_count": 65,
+          "like_count": 231,
+          "listed_count": 7,
+          "media_count": 917,
+          "tweet_count": 4029
+        },
+        "url": "https://t.co/iyn2OLbYhX",
+        "username": "YuwenMewo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-26T08:25:46.000Z",
+        "description": "哈尔滨xyn /  含🍭五个月/同类互关 /已有对象 /精神正常 /不歌手od /无证",
+        "id": "2070422784073998336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115382425987772718",
+        "name": "未嫣.🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070422784073998336/1782462540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070425287435956224/FxzSaRT8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55,
+          "following_count": 171,
+          "like_count": 193,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 25
+        },
+        "url": "",
+        "username": "qn5ly",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

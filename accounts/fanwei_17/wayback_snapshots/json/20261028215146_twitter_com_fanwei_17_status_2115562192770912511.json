@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1638959586140098560",
+    "conversation_id": "2115478651059970165",
+    "created_at": "2026-10-28T21:51:46.000Z",
+    "display_text_range": [
+      13,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T22:51:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115562192770912511"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1246704067075657728",
+          "start": 0,
+          "username": "Helium_0318"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115562192770912511",
+    "in_reply_to_user_id": "1246704067075657728",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115560640307982830",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Helium_0318 对我来说pr情怀杀太强了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1638959586140098560",
+        "conversation_id": "2115478651059970165",
+        "created_at": "2026-10-28T21:51:46.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T22:51:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115562192770912511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1246704067075657728",
+              "start": 0,
+              "username": "Helium_0318"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115562192770912511",
+        "in_reply_to_user_id": "1246704067075657728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115560640307982830",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Helium_0318 对我来说pr情怀杀太强了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1246704067075657728",
+        "conversation_id": "2115478651059970165",
+        "created_at": "2026-10-28T21:45:36.000Z",
+        "display_text_range": [
+          11,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T22:45:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115560640307982830"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1638959586140098560",
+              "start": 0,
+              "username": "fanwei_17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115560640307982830",
+        "in_reply_to_user_id": "1638959586140098560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115478651059970165",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fanwei_17 菲尼布特作为巴氯芬的类似物，对我而言起效慢且容易引起呕吐，所以我还是喜欢pr+巴氯芬"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-23T17:43:19.000Z",
+        "description": "无性别enby/trip report/偏爱:@Numiouoo 👁️\n药理help/互动互fo/友全部/社交障碍(私信慢回请见谅)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 23,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiuyouforwhite",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiuyouforwhite",
+                "start": 0,
+                "url": "https://t.co/70X6nkO8V4"
+              }
+            ]
+          }
+        },
+        "id": "1638959586140098560",
+        "is_identity_verified": false,
+        "location": "Thrillingly pointless",
+        "most_recent_tweet_id": "2115562192770912511",
+        "name": "反胃的Sisyphus",
+        "pinned_tweet_id": "2072788008865243544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1638959586140098560/1777837107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043493826246082560/syYxrkxW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2974,
+          "following_count": 1471,
+          "like_count": 6480,
+          "listed_count": 2,
+          "media_count": 84,
+          "tweet_count": 3027
+        },
+        "url": "https://t.co/70X6nkO8V4",
+        "username": "fanwei_17",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-05T07:39:54.000Z",
+        "description": "2026.8.13/大龄天残mtx/来自山西/现居北京海淀/灌注主播谢谢喵/欢迎与我交朋友互fo，我好缺朋友的QAQ",
+        "id": "1246704067075657728",
+        "is_identity_verified": false,
+        "location": "北京，海淀",
+        "most_recent_tweet_id": "2115560640307982830",
+        "name": "Helium_0318",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1246704067075657728/1778647717",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1533747802043428865/YuAcCI2M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83,
+          "following_count": 245,
+          "like_count": 343,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 316
+        },
+        "url": "",
+        "username": "Helium_0318",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

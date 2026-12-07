@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1638959586140098560",
+    "conversation_id": "2115603872844804586",
+    "created_at": "2026-10-30T20:02:39.000Z",
+    "display_text_range": [
+      23,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T21:02:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116259506468667476"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2038314157359972352",
+          "start": 0,
+          "username": "mephedroned"
+        },
+        {
+          "end": 22,
+          "id": "936782105605836802",
+          "start": 13,
+          "username": "Josikinz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116259506468667476",
+    "in_reply_to_user_id": "2038314157359972352",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115723020463387001",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mephedroned @Josikinz Me too. Can we follow each other"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1638959586140098560",
+        "conversation_id": "2115603872844804586",
+        "created_at": "2026-10-30T20:02:39.000Z",
+        "display_text_range": [
+          23,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T21:02:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116259506468667476"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2038314157359972352",
+              "start": 0,
+              "username": "mephedroned"
+            },
+            {
+              "end": 22,
+              "id": "936782105605836802",
+              "start": 13,
+              "username": "Josikinz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116259506468667476",
+        "in_reply_to_user_id": "2038314157359972352",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115723020463387001",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mephedroned @Josikinz Me too. Can we follow each other"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2038314157359972352",
+        "conversation_id": "2115603872844804586",
+        "created_at": "2026-10-29T08:30:50.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T09:30:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115723020463387001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 164,
+              "id": "936782105605836802",
+              "start": 155,
+              "username": "Josikinz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115723020463387001",
+        "in_reply_to_user_id": "2038314157359972352",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4133,
+          "like_count": 32,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115603872844804586",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "To any concerned new faces: hi! I’m Gabby, and I’m a psychopharmacology and all-around drug nerd who loves the subjective effect index a bit too much (s/o @Josikinz). I have a lengthy history with drugs and study them with full autistic joy. I appreciate concern, but don’t worry!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-23T17:43:19.000Z",
+        "description": "无性别enby/trip report/偏爱:@Numiouoo 👁️\n药理help/互动互fo/友全部/社交障碍(私信慢回请见谅)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 23,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiuyouforwhite",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiuyouforwhite",
+                "start": 0,
+                "url": "https://t.co/70X6nkO8V4"
+              }
+            ]
+          }
+        },
+        "id": "1638959586140098560",
+        "is_identity_verified": false,
+        "location": "Thrillingly pointless",
+        "most_recent_tweet_id": "2116259506468667476",
+        "name": "反胃的Sisyphus",
+        "pinned_tweet_id": "2072788008865243544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1638959586140098560/1777837107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043493826246082560/syYxrkxW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3015,
+          "following_count": 1478,
+          "like_count": 6586,
+          "listed_count": 2,
+          "media_count": 88,
+          "tweet_count": 3062
+        },
+        "url": "https://t.co/70X6nkO8V4",
+        "username": "fanwei_17",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-29T17:56:10.000Z",
+        "description": "18+ mdni・she/her・fake girl on the internet・harm reductionist & software dork・the drug i abuse the most @yowoshee・backup @metaphedroned・priv @dotunwrap",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 103,
+                "username": "yowoshee"
+              },
+              {
+                "end": 134,
+                "start": 120,
+                "username": "metaphedroned"
+              },
+              {
+                "end": 150,
+                "start": 140,
+                "username": "dotunwrap"
+              }
+            ]
+          }
+        },
+        "id": "2038314157359972352",
+        "is_identity_verified": false,
+        "location": "your phone / computer",
+        "most_recent_tweet_id": "2116097373634199947",
+        "name": "cathinone canine",
+        "pinned_tweet_id": "2077774433746305144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038314157359972352/1787633779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067541183501307904/dp4arC06_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 930,
+          "following_count": 154,
+          "like_count": 739,
+          "listed_count": 2,
+          "media_count": 62,
+          "tweet_count": 594
+        },
+        "url": "",
+        "username": "mephedroned",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-02T02:20:33.000Z",
+        "description": "Researcher & 1st hire @mindstatedesign \nSubjective Effect Documentation expert, founder of various projects, glitchybrained-intersex-technoshaman (views=mine)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 22,
+                "username": "mindstatedesign"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "josiekins.xyz",
+                "end": 23,
+                "expanded_url": "http://josiekins.xyz",
+                "start": 0,
+                "url": "https://t.co/r0b1px4cKB"
+              }
+            ]
+          }
+        },
+        "id": "936782105605836802",
+        "is_identity_verified": false,
+        "location": "hyperspace",
+        "most_recent_tweet_id": "2116202692884476148",
+        "name": "Josie Kins",
+        "pinned_tweet_id": "2095311355775725761",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/936782105605836802/1750726457",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1603209877966315521/M0J9toDl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17548,
+          "following_count": 801,
+          "like_count": 986,
+          "listed_count": 141,
+          "media_count": 360,
+          "tweet_count": 2086
+        },
+        "url": "https://t.co/r0b1px4cKB",
+        "username": "Josikinz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

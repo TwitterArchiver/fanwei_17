@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1638959586140098560",
+    "conversation_id": "2116970850855624974",
+    "created_at": "2026-11-01T19:43:14.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T20:43:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116979396565401886"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2116979396565401886",
+    "in_reply_to_user_id": "1638959586140098560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116970850855624974",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "3:41躯体高潮感强烈 快感比幻觉更难以承受\n3:42 世界沙哑 我在沙发上打滚 快感太强烈了 难以承受"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1181,
+        "media_key": "3_2116970822929887232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWD9v0yaMAA_wvM.jpg",
+        "width": 1181
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1638959586140098560",
+        "conversation_id": "2116970850855624974",
+        "created_at": "2026-11-01T19:43:14.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T20:43:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116979396565401886"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116979396565401886",
+        "in_reply_to_user_id": "1638959586140098560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116970850855624974",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "3:41躯体高潮感强烈 快感比幻觉更难以承受\n3:42 世界沙哑 我在沙发上打滚 快感太强烈了 难以承受"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116970822929887232"
+          ]
+        },
+        "author_id": "1638959586140098560",
+        "conversation_id": "2116970850855624974",
+        "created_at": "2026-11-01T19:09:16.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T20:09:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116970850855624974"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/on1BI5URql",
+              "end": 109,
+              "expanded_url": "https://x.com/fanwei_17/status/2116970850855624974/photo/1",
+              "media_key": "3_2116970822929887232",
+              "start": 86,
+              "url": "https://t.co/on1BI5URql"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116970850855624974",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116970822929887232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 136,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "LSD 极端剂量测试\n凌晨3:00 0.6mg舌下含服\n没有准备下机药与sitter(严禁模仿)\n已清空耐受 但机体对迷幻剂整体存在耐受\n仅供参考 支持科学减害 禁止模仿 https://t.co/on1BI5URql"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-23T17:43:19.000Z",
+        "description": "无性别enby/trip report/偏爱:@Numiouoo \n药理help/互动互fo/友全部/社交障碍(私信慢回漏回请见谅,非眼熟不闲聊,非眼熟提问药理请使用问答箱)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 23,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiuyouforwhite",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiuyouforwhite",
+                "start": 0,
+                "url": "https://t.co/70X6nkO8V4"
+              }
+            ]
+          }
+        },
+        "id": "1638959586140098560",
+        "is_identity_verified": false,
+        "location": "Thrillingly pointless",
+        "most_recent_tweet_id": "2116979396565401886",
+        "name": "反胃的Sisyphus",
+        "pinned_tweet_id": "2072788008865243544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1638959586140098560/1777837107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043493826246082560/syYxrkxW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3026,
+          "following_count": 1492,
+          "like_count": 6618,
+          "listed_count": 2,
+          "media_count": 89,
+          "tweet_count": 3069
+        },
+        "url": "https://t.co/70X6nkO8V4",
+        "username": "fanwei_17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

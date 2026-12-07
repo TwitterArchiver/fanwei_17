@@ -1,0 +1,210 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115582344501563392"
+      ]
+    },
+    "author_id": "1638959586140098560",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115582363841560818",
+    "created_at": "2026-10-28T23:11:55.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T00:11:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115582363841560818"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BQ1Gg2oO2f",
+          "end": 55,
+          "expanded_url": "https://x.com/fanwei_17/status/2115582363841560818/photo/1",
+          "media_key": "3_2115582344501563392",
+          "start": 32,
+          "url": "https://t.co/BQ1Gg2oO2f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115582363841560818",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115582344501563392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "回顾一下之前写的256合一问答帖\n我的社交欲和精力一去不复返了 https://t.co/BQ1Gg2oO2f"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2115582344501563392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVwO7vkakAAt9W8.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115582344501563392"
+          ]
+        },
+        "author_id": "1638959586140098560",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115582363841560818",
+        "created_at": "2026-10-28T23:11:55.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T00:11:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115582363841560818"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BQ1Gg2oO2f",
+              "end": 55,
+              "expanded_url": "https://x.com/fanwei_17/status/2115582363841560818/photo/1",
+              "media_key": "3_2115582344501563392",
+              "start": 32,
+              "url": "https://t.co/BQ1Gg2oO2f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115582363841560818",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115582344501563392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "回顾一下之前写的256合一问答帖\n我的社交欲和精力一去不复返了 https://t.co/BQ1Gg2oO2f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-23T17:43:19.000Z",
+        "description": "无性别enby/trip report/偏爱:@Numiouoo 👁️\n药理help/互动互fo/友全部/社交障碍(私信慢回请见谅)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 23,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiuyouforwhite",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiuyouforwhite",
+                "start": 0,
+                "url": "https://t.co/70X6nkO8V4"
+              }
+            ]
+          }
+        },
+        "id": "1638959586140098560",
+        "is_identity_verified": false,
+        "location": "Thrillingly pointless",
+        "most_recent_tweet_id": "2115582363841560818",
+        "name": "反胃的Sisyphus",
+        "pinned_tweet_id": "2072788008865243544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1638959586140098560/1777837107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043493826246082560/syYxrkxW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2975,
+          "following_count": 1473,
+          "like_count": 6481,
+          "listed_count": 2,
+          "media_count": 86,
+          "tweet_count": 3031
+        },
+        "url": "https://t.co/70X6nkO8V4",
+        "username": "fanwei_17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

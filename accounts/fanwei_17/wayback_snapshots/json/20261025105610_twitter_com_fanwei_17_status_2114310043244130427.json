@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1638959586140098560",
+    "conversation_id": "2114278997421105418",
+    "created_at": "2026-10-25T10:56:10.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T11:56:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114310043244130427"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1481172876589821952",
+          "start": 0,
+          "username": "Easter_buny"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114310043244130427",
+    "in_reply_to_user_id": "1481172876589821952",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114278997421105418",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Easter_buny 青年大学习"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114278975673610240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdthsUaMAAqpmq.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114278975682097152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdthsWbsAAg69b.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2114278975694663680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdthsZbcAAD5bf.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114278975686279168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdthsXbgAA36bf.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1638959586140098560",
+        "conversation_id": "2114278997421105418",
+        "created_at": "2026-10-25T10:56:10.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T11:56:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114310043244130427"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1481172876589821952",
+              "start": 0,
+              "username": "Easter_buny"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114310043244130427",
+        "in_reply_to_user_id": "1481172876589821952",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114278997421105418",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Easter_buny 青年大学习"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114278975673610240",
+            "3_2114278975682097152",
+            "3_2114278975694663680",
+            "3_2114278975686279168"
+          ]
+        },
+        "author_id": "1481172876589821952",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2114278997421105418",
+        "created_at": "2026-10-25T08:52:49.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T09:52:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114278997421105418"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/auVmMUhtR9",
+              "end": 167,
+              "expanded_url": "https://x.com/Easter_buny/status/2114278997421105418/photo/1",
+              "media_key": "3_2114278975673610240",
+              "start": 144,
+              "url": "https://t.co/auVmMUhtR9"
+            },
+            {
+              "display_url": "pic.x.com/auVmMUhtR9",
+              "end": 167,
+              "expanded_url": "https://x.com/Easter_buny/status/2114278997421105418/photo/1",
+              "media_key": "3_2114278975682097152",
+              "start": 144,
+              "url": "https://t.co/auVmMUhtR9"
+            },
+            {
+              "display_url": "pic.x.com/auVmMUhtR9",
+              "end": 167,
+              "expanded_url": "https://x.com/Easter_buny/status/2114278997421105418/photo/1",
+              "media_key": "3_2114278975694663680",
+              "start": 144,
+              "url": "https://t.co/auVmMUhtR9"
+            },
+            {
+              "display_url": "pic.x.com/auVmMUhtR9",
+              "end": 167,
+              "expanded_url": "https://x.com/Easter_buny/status/2114278997421105418/photo/1",
+              "media_key": "3_2114278975686279168",
+              "start": 144,
+              "url": "https://t.co/auVmMUhtR9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114278997421105418",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114278975673610240"
+          },
+          {
+            "media_key": "3_2114278975682097152"
+          },
+          {
+            "media_key": "3_2114278975694663680"
+          },
+          {
+            "media_key": "3_2114278975686279168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 548,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "神秘巧克力制作教程（叶片版本）\n把新鲜的weed叶片115℃烘烤40分钟，碾碎之后加入烧杯，再加入过量酒精，最好是刚刚盖住然后多一点点，室温浸泡1小时或者低温浸泡3-4小时过滤，残渣再用酒精泡15分钟，过滤，把两遍滤液合并，再80摄氏度蒸发酒精，你就可以获得thc粗油了\n（龟速更新中） https://t.co/auVmMUhtR9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-23T17:43:19.000Z",
+        "description": "无性别enby/药理help/互动互fo/偏爱:@Numiouoo/友跨友同友全部/暂勿私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiuyouforwhite",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiuyouforwhite",
+                "start": 0,
+                "url": "https://t.co/70X6nkO8V4"
+              }
+            ]
+          }
+        },
+        "id": "1638959586140098560",
+        "is_identity_verified": false,
+        "location": "Thrillingly pointless",
+        "most_recent_tweet_id": "2114310043244130427",
+        "name": "反胃的Sisyphus",
+        "pinned_tweet_id": "2072788008865243544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1638959586140098560/1777837107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043493826246082560/syYxrkxW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2906,
+          "following_count": 1469,
+          "like_count": 6355,
+          "listed_count": 2,
+          "media_count": 78,
+          "tweet_count": 2982
+        },
+        "url": "https://t.co/70X6nkO8V4",
+        "username": "fanwei_17",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-12T07:55:43.000Z",
+        "description": "If I love you less, will you love me more?",
+        "id": "1481172876589821952",
+        "is_identity_verified": false,
+        "location": "地狱 ",
+        "most_recent_tweet_id": "2114307537826992455",
+        "name": "buny",
+        "pinned_tweet_id": "2053423562250465515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1481172876589821952/1785943172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065339877789724672/EArQgT61_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8912,
+          "following_count": 1376,
+          "like_count": 72685,
+          "listed_count": 9,
+          "media_count": 3247,
+          "tweet_count": 20454
+        },
+        "url": "",
+        "username": "Easter_buny",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
